@@ -4,8 +4,8 @@
 
 ## Содержание
 
-- [`assignment/`](./assignment/) — методические указания в формате PDF;
-- [`notebooks/`](./notebooks/) — ноутбук с реализациями экспериментов, таблицами, графиками и выводами;
+- [`assignment/assignment.pdf`](./assignment/assignment.pdf) — методические указания в формате PDF;
+- [`notebooks/first-order-methods.ipynb`](./notebooks/first-order-methods.ipynb) — отчет с реализациями экспериментов, таблицами, графиками и выводами;
 - [`src/`](./src/) — реализации оптимизаторов с общим интерфейсом;
 - [`requirements.txt`](./requirements.txt) — закреплённые версии зависимостей.
 
@@ -26,7 +26,7 @@
 
 ```bash
 python -m pip install -r lab-01-first-order-methods/requirements.txt
-jupyter lab lab-01-first-order-methods/notebooks/lab1_first_order_methods.ipynb
+jupyter lab lab-01-first-order-methods/notebooks/first-order-methods.ipynb
 ```
 
 Запускайте ячейки ноутбука сверху вниз. Он сохраняет результаты экспериментов и строит таблицы и графики.
